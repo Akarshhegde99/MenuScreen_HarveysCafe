@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@import "swiper/css";
+@import "swiper/css/effect-coverflow";
+@import "swiper/css/autoplay";
+
+:root {
+  --background: #0f0f0f;
+  --foreground: #ffffff;
+  --primary: #ff4d00;
+  --primary-glow: rgba(255, 77, 0, 0.4);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --font-sans: var(--font-outfit);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden; /* No scroll for TV display */
+}
+
+/* Glassmorphism utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.glow-text {
+  text-shadow: 0 0 20px var(--primary-glow);
+}
+
+.glow-box {
+  box-shadow: 0 0 30px var(--primary-glow);
+}

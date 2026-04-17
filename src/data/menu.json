@@ -1,0 +1,194 @@
+{
+  "categories": [
+    {
+      "id": "c1",
+      "name": "Pizza",
+      "image": "/images/cheese-pizza.png"
+    },
+    {
+      "id": "c2",
+      "name": "Burgers",
+      "image": "/images/chicken-tikka-burger.png"
+    },
+    {
+      "id": "c3",
+      "name": "Rolls",
+      "image": "/images/bbq-roll.png"
+    },
+    {
+      "id": "c4",
+      "name": "Pasta",
+      "image": "/images/alfredo.jpg"
+    },
+    {
+      "id": "c5",
+      "name": "Fries",
+      "image": "/images/cheesy-fries.png"
+    },
+    {
+      "id": "c6",
+      "name": "Broasted",
+      "image": "/images/broasted-chicken.png"
+    },
+    {
+      "id": "c7",
+      "name": "Biryani",
+      "image": "/images/nati-biryani.png"
+    },
+    {
+      "id": "c8",
+      "name": "Milkshakes",
+      "image": "/images/oreo-milkshake.png"
+    },
+    {
+      "id": "c9",
+      "name": "Drinks",
+      "image": "/images/mango.png"
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "categoryId": "c4",
+      "categoryName": "Pasta",
+      "name": "Alfredo Pasta",
+      "price": "₹179",
+      "shortDescription": "Creamy white sauce pasta",
+      "fullDescription": "Rich and creamy Alfredo pasta cooked with herbs and parmesan cheese.",
+      "ingredients": "Pasta, Cream, Parmesan, Herbs",
+      "addons": "Extra Cheese (+₹30)",
+      "isChefSpecial": false,
+      "image": "/images/alfredo.jpg"
+    },
+    {
+      "id": "i2",
+      "categoryId": "c4",
+      "categoryName": "Pasta",
+      "name": "Chicken Alfredo Pasta",
+      "price": "₹219",
+      "shortDescription": "Creamy pasta with grilled chicken",
+      "fullDescription": "Classic Alfredo pasta combined with juicy grilled chicken pieces.",
+      "ingredients": "Pasta, Chicken, Cream, Herbs",
+      "addons": "Extra Chicken (+₹50)",
+      "isChefSpecial": true,
+      "image": "/images/alfredo-chicken-pasta.png"
+    },
+    {
+      "id": "i3",
+      "categoryId": "c1",
+      "categoryName": "Pizza",
+      "name": "Cheese Pizza",
+      "price": "₹199",
+      "shortDescription": "Classic cheesy pizza",
+      "fullDescription": "Loaded with mozzarella cheese on a crispy baked base.",
+      "ingredients": "Dough, Cheese, Tomato Sauce",
+      "addons": "Extra Cheese (+₹40)",
+      "isChefSpecial": false,
+      "image": "/images/cheese-pizza.png"
+    },
+    {
+      "id": "i4",
+      "categoryId": "c1",
+      "categoryName": "Pizza",
+      "name": "Chicken Pizza",
+      "price": "₹249",
+      "shortDescription": "Chicken loaded pizza",
+      "fullDescription": "Juicy chicken toppings with rich cheese blend.",
+      "ingredients": "Chicken, Cheese, Sauce",
+      "addons": "Extra Chicken (+₹60)",
+      "isChefSpecial": true,
+      "image": "/images/chicken-pizza.png"
+    },
+    {
+      "id": "i5",
+      "categoryId": "c2",
+      "categoryName": "Burgers",
+      "name": "Chicken Zinger Burger",
+      "price": "₹159",
+      "shortDescription": "Crispy chicken burger",
+      "fullDescription": "Crunchy fried chicken patty with mayo and fresh lettuce.",
+      "ingredients": "Chicken Patty, Bun, Mayo",
+      "addons": "Extra Patty (+₹70)",
+      "isChefSpecial": true,
+      "image": "/images/chicken-zinger-burger.png"
+    },
+    {
+      "id": "i6",
+      "categoryId": "c3",
+      "categoryName": "Rolls",
+      "name": "BBQ Chicken Roll",
+      "price": "₹149",
+      "shortDescription": "Smoky BBQ roll",
+      "fullDescription": "Soft wrap filled with smoky BBQ chicken and sauces.",
+      "ingredients": "Chicken, Wrap, Sauce",
+      "addons": "Extra Chicken (+₹40)",
+      "isChefSpecial": false,
+      "image": "/images/bbq-roll.png"
+    },
+    {
+      "id": "i7",
+      "categoryId": "c6",
+      "categoryName": "Broasted",
+      "name": "Broasted Chicken",
+      "price": "₹199",
+      "shortDescription": "Crispy fried chicken",
+      "fullDescription": "Juicy chicken deep fried with signature spices.",
+      "ingredients": "Chicken, Spices",
+      "addons": "Extra Piece (+₹70)",
+      "isChefSpecial": true,
+      "image": "/images/broasted-chicken.png"
+    },
+    {
+      "id": "i8",
+      "categoryId": "c5",
+      "categoryName": "Fries",
+      "name": "Peri Peri Fries",
+      "price": "₹119",
+      "shortDescription": "Spicy fries",
+      "fullDescription": "Crispy fries tossed in peri peri seasoning.",
+      "ingredients": "Potato, Spice Mix",
+      "addons": "Extra Cheese (+₹30)",
+      "isChefSpecial": false,
+      "image": "/images/peri-peri-fries.png"
+    },
+    {
+      "id": "i9",
+      "categoryId": "c7",
+      "categoryName": "Biryani",
+      "name": "Chicken Biryani",
+      "price": "₹199",
+      "shortDescription": "Spiced rice with chicken",
+      "fullDescription": "Aromatic basmati rice cooked with tender chicken and spices.",
+      "ingredients": "Rice, Chicken, Spices",
+      "addons": "Extra Chicken (+₹60)",
+      "isChefSpecial": true,
+      "image": "/images/nati-biryani.png"
+    },
+    {
+      "id": "i10",
+      "categoryId": "c8",
+      "categoryName": "Milkshakes",
+      "name": "Oreo Milkshake",
+      "price": "₹149",
+      "shortDescription": "Creamy Oreo shake",
+      "fullDescription": "Thick shake blended with Oreo cookies and cream.",
+      "ingredients": "Milk, Oreo, Ice Cream",
+      "addons": "Extra Oreo (+₹20)",
+      "isChefSpecial": false,
+      "image": "/images/oreo-milkshake.png"
+    },
+    {
+      "id": "i11",
+      "categoryId": "c9",
+      "categoryName": "Drinks",
+      "name": "Virgin Mojito",
+      "price": "₹119",
+      "shortDescription": "Minty lime drink",
+      "fullDescription": "Refreshing lime and mint based cooler.",
+      "ingredients": "Mint, Lime, Soda",
+      "addons": "Extra Mint (+₹10)",
+      "isChefSpecial": false,
+      "image": "/images/virgin-mojito.png"
+    }
+  ]
+}
